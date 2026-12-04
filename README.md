@@ -11,3 +11,6 @@ ikhlaswrui-gif
 
 ## Licence
 Ce projet est sous licence MIT.
+## Méthode
+
+Le taux de croissance est calculé sur la phase exponentielle.
